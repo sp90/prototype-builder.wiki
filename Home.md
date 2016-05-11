@@ -4,10 +4,6 @@
 
 * [About the project](About-the-project)
 * [Getting start](Getting-start)
+* Contributions guide
 * Todo's
 * Changelog
-
-
-**Nomis**
-
-Follow me my blog <a href="http://nomis.dk">nomis.dk</a>

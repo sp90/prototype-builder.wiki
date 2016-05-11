@@ -2,7 +2,7 @@
 
 # Prototype-builder
 
-* About the project
+* [About the project](About-the-project)
 * Getting start
 * What's included
 * Todo's

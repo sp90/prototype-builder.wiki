@@ -3,8 +3,7 @@
 # Prototype-builder
 
 * [About the project](About-the-project)
-* Getting start
-* What's included
+* [Getting start](Getting-start)
 * Todo's
 * Changelog
 
